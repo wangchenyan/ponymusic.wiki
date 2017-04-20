@@ -1,4 +1,4 @@
 Welcome to the PonyMusic wiki!
 
 
-太棒了！
+太棒了！！！
